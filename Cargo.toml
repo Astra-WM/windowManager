@@ -1,0 +1,11 @@
+[package]
+name = "astra"
+version = "0.1.0 INDEV"
+edition = "2021"
+description = "a smple M3 shell for hyprland"
+
+[dependencies]
+iced = { version = "0.13", features = ["tokio"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["time"] }
