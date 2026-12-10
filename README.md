@@ -1,7 +1,3 @@
-# windowManager
-replaces Astra-Window-Manager repository
-!!! THIS PART WAS JUST A WARNNG ITS GONNA BE REMOVED N A WHILE !!!
-
 # ✨ Astra-WM
 
 **A modern, lightweight desktop shell for Hyprland, built with Rust and Material Design 3.**
